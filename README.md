@@ -1,5 +1,9 @@
 # Boost make.fun's newest posts on X — 29 November 2026
 
+[![make.fun · boost-x-daily-20261129-0000](https://make.fun/badge/boost-x-daily-20261129-0000.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-0000/wayangprint/makefun-boost-x-daily-20261129-0000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-0000/wayangprint/makefun-boost-x-daily-20261129-0000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+
 An entry for make.fun's bounty `boost-x-daily-20261129-0000` ("Boost make.fun's
 newest posts on X", $100 shared by the top 50). The entry is the four X posts
 below: each one quotes a different one of make.fun's newest posts on
@@ -13,10 +17,10 @@ X is @makefunai.
 
 ## The four posts
 
-1. https://x.com/pumamentari/status/2126858575641473217
-2. https://x.com/pumamentari/status/2126858854600421683
-3. https://x.com/pumamentari/status/2126859067524358632
-4. https://x.com/pumamentari/status/2126859292095713508
+1. https://x.com/pumamentari/status/2126858575641473217 — quotes @makefunai's Snag post (https://x.com/makefunai/status/2126802318142456025)
+2. https://x.com/pumamentari/status/2126858854600421683 — quotes @makefunai's Snag free-stuff post (https://x.com/makefunai/status/2126802662632968376)
+3. https://x.com/pumamentari/status/2126859067524358632 — quotes @makefunai's Frontrun post (https://x.com/makefunai/status/2126777270366880026)
+4. https://x.com/pumamentari/status/2126859292095713508 — quotes @makefunai's token launch radar post (https://x.com/makefunai/status/2126777517247787342)
 
 Every post quotes a different post of make.fun's pool (the pool opens at the
 floor post the bounty names, id 2126464138864152907), was posted on 29 November
